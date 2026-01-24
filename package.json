@@ -1,0 +1,57 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "system-informer",
+  "title": "System Informer",
+  "description": "Manage processes and view system resource consumption using System Informer",
+  "icon": "icon.png",
+  "author": "dwest",
+  "access": "public",
+  "categories": ["System", "Productivity"],
+  "license": "MIT",
+  "type": "module",
+  "platforms": ["windows"],
+  "commands": [
+    {
+      "name": "list-processes",
+      "title": "List Processes",
+      "description": "View running processes with CPU and memory usage",
+      "mode": "view"
+    },
+    {
+      "name": "kill-process",
+      "title": "Kill Process",
+      "description": "Search and kill a running process",
+      "mode": "view"
+    },
+    {
+      "name": "system-stats",
+      "title": "System Stats",
+      "description": "View CPU, memory, and disk usage",
+      "mode": "view"
+    },
+    {
+      "name": "open-system-informer",
+      "title": "Open System Informer",
+      "description": "Open the System Informer application",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.81.2",
+    "@raycast/utils": "^1.16.5"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "20.8.10",
+    "@types/react": "19.0.10",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.4"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint"
+  }
+}
